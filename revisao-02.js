@@ -1,4 +1,5 @@
 //Exercício 1: O Método Básico
+
 const calculadora = {
     valor: 0,
     adicionar: function(num) {
